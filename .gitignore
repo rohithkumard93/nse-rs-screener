@@ -1,0 +1,15 @@
+# Python & OS
+__pycache__/
+*.py[cod]
+*.pkl
+.DS_Store
+Thumbs.db
+
+# Local runtime cache & paper trading ledger
+cache/
+data/
+
+# Scratch / test scripts
+monitor_scan.py
+monitor_scan2.py
+scan_55.py
